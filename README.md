@@ -9,9 +9,6 @@
   <a href="mailto:andres@r2n.dev">
     <img src="https://img.shields.io/badge/Email-andres%40r2n.dev-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/andres-artunduaga/">
-    <img src="https://img.shields.io/badge/LinkedIn-Andres%20Artunduaga-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="https://wa.me/573195036643">
     <img src="https://img.shields.io/badge/WhatsApp-+57%20319%20503%206643-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
