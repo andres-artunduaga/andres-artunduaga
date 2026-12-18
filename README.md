@@ -89,5 +89,4 @@ For the complete timeline and full project details, visit **[r2n.dev](https://r2
 I am open to senior frontend opportunities where I can contribute to platform modernization, design systems, and user-centered product delivery.
 
 - Portfolio: **[r2n.dev](https://r2n.dev)**
-- LinkedIn: **[andres-artunduaga](https://www.linkedin.com/in/andres-artunduaga/)**
 - Email: **[andres@r2n.dev](mailto:andres@r2n.dev)**
